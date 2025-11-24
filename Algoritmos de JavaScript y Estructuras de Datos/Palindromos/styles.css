@@ -1,0 +1,78 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: system-ui;
+    display: grid;
+    place-content: center;
+    height: 100vh;
+    width: 100vw;
+    background-color: aliceblue;
+}
+
+.main-container {
+    background-color: rgb(32, 79, 129);
+    padding: 6vw;
+    border-radius: 20px;
+}
+
+h1 {
+    margin: 0;
+    margin-bottom: 15px;
+    color: white;
+    line-height: 1;
+}
+
+.main-container {
+    text-align: center;
+}
+
+#text-input {
+    outline: none;
+    border: none;
+    border-bottom: 2px solid white;
+    padding: 12px;
+    font-size: 18px;
+    font-weight: 100;
+    color: white;
+    font-family: monospace;
+    background-color: transparent;
+    text-align: center;
+}
+
+#text-input::placeholder {
+    color: rgba(255, 255, 255, 0.564);
+    font-size: 16px;
+}
+
+#check-btn {
+    padding: 10px;
+    border-radius: 4px;
+    border: none;
+    background-color: white;
+    color: black;
+    font-weight: 600;
+    font-family: sans-serif;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-left: 8px;
+    cursor: pointer;
+}
+
+.input-container {
+    margin-bottom: 30px;
+}
+
+#check-btn:active {
+    background-color: rgb(235, 235, 235);
+}
+
+#result {
+    color: white;
+    font-size: 24px;
+}
+
+@media (min-width:750px) {
+    .main-container {
+        padding: 45px;
+    }
+}

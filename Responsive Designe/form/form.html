@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+  <body>
+    <form id="survey-form">
+      <header>
+        <h1 id="title">Survey Form</h1>
+      <p id="description">This is a form for freeCodeCamp</p>
+      </header>
+      <div class="inputs">
+        <label id="name-label">
+          Name
+          <input required type="text" id="name" placeholder="Enter your name...">
+        </label>
+        <label id="email-label">
+          Email
+          <input required type="email" id="email" placeholder="Enter your email...">
+        </label>
+        <label id="number-label">
+          Number
+          <input min="0" max="1000000" type="number" id="number" placeholder="Enter a number...">
+        </label>
+        <div class="select">
+          <p class="description">What is your favorite programming language?</p>
+          <select title="Options" id="dropdown">
+            <option value="Python">Python</option>
+            <option value="Ruby">Ruby</option>
+            <option value="Java">Java</option>
+            <option value="C#">C#</option>
+            <option value="PHP">PHP</option>
+            <option value="C/C++">C/C++</option>
+            <option value="R">R</option>
+            <option value="Swift">Swift</option>
+            <option value="Go">Go</option>
+            <option value="Kotlin">Kotlin</option>
+            <option value="JavaScript">JavaScript</option>
+          </select>
+        </div>
+      </div>
+        <div class="radio-buttons">
+          <p class="description">Which of these languages ​​do you prefer?</p>
+          <label class="radio-label">
+            Python
+            <input value="python" type="radio" name="radio">
+          </label>
+          <label class="radio-label">
+            Java
+            <input value="Java" type="radio" name="radio">
+          </label>
+        </div>
+        <p class="description">What are the languages ​​you really know?</p>
+        <div class="checkboxs">
+          <div class="group-options">
+            <label class="checkbox-option">
+              Python
+              <input type="checkbox" value="Python">
+            </label>
+            <label class="checkbox-option">
+              Java
+              <input type="checkbox" value="Java">
+            </label>
+          </div>
+          <div class="group-options">
+            <label class="checkbox-option">
+              C#
+              <input type="checkbox" value="C#">
+            </label>
+            <label class="checkbox-option">
+              PHP
+              <input type="checkbox" value="PHP">
+            </label>
+          </div>
+          <div class="group-options">
+            <label class="checkbox-option">
+              C/C++
+              <input type="checkbox" value="C/C++">
+            </label>
+            <label class="checkbox-option">
+              JavaScript
+              <input type="checkbox" value="JavaScript">
+            </label>
+          </div>
+        </div>
+        <div class="submit">
+          <textarea placeholder="Additional comments..."></textarea>
+          <button id="submit" type="submit">Submit</button>
+        </div>
+    </form>
+  </body>
+</html>

@@ -1,0 +1,535 @@
+:root {
+    margin: 0;
+    padding: 0;
+}
+
+#survey-form {
+    background-image: url('https://cdn.pixabay.com/photo/2015/06/24/02/12/the-blurred-819391_1280.jpg');
+    background-size: cover;
+    padding: 20px;
+    padding-top: 0;
+    align-items: center;
+    gap: 10px;
+    border-radius: 10px;
+    box-shadow: 15px 15px 30px rgba(0, 0, 0, 0.438);
+    font-family: system-ui;
+}
+
+html {
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image: url('https://cdn.pixabay.com/photo/2015/06/24/02/12/the-blurred-819389_1280.jpg');
+}
+
+body {
+    padding: 0;
+    margin: 10vh 40px;
+    background-repeat: no-repeat;
+    background-size:cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#title {
+    font-size: 7vw;
+    color: rgb(255, 255, 255);
+    text-shadow: 5px 5px 5px rgba(0, 0, 0, 0.365);
+    margin-bottom: 10px;
+}
+
+#description {
+    font-size: 3vw;
+    margin-top: 0;
+    font-weight:600;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.321);
+    color: rgba(207, 207, 207, 0.777);
+}
+
+label {
+    display: flex;
+    color: rgba(255, 255, 255, 0.897);
+    font-weight: bold;
+    flex-direction: column;
+    font-size: 3.5vw;
+}
+
+input {
+    margin-bottom: 10px;
+    font-size: 3vw;
+    padding: 10px 12px;
+    border-radius: 4px;
+    outline: none;
+    border: none;
+    cursor: pointer; 
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.submit {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.select {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+select {
+    cursor: pointer; 
+    padding: 10px;
+    outline: none;
+    border-radius: 10px;
+    border: none;
+    font-size: 3vw;
+}
+
+.description {
+    font-size: 3.5vw;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+}
+
+.radio-buttons {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+.radio-label {
+    cursor: pointer;
+}
+
+.checkboxs {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    justify-content: center;
+}
+
+.checkbox-option {
+    display: flex;
+    cursor: pointer; 
+    flex-direction: row;
+    width: 16vw;
+    justify-content: space-between;
+}
+
+input[type="checkbox"] {
+    width: 20px;
+    height: 20px; 
+    margin-top: 1vw;
+    accent-color: #81c2d1; 
+    cursor: pointer; 
+}
+
+textarea {
+    width: 75%;
+    height: 16vw;
+    font-size: 3.5vw;
+    outline: none;
+    border-radius: 4px;
+    border: none;
+    resize: none;
+    margin-bottom: 16px;
+}
+
+textarea::placeholder {
+    font-size: 3.5vw;
+    color: rgba(0, 0, 0, 0.305);
+}
+
+button[type="submit"] {
+    background-color: #71b0c2; 
+    color: white; 
+    border: none; 
+    padding: 10px 20px; 
+    font-size: 3.2vw; 
+    border-radius: 5px; 
+    cursor: pointer; 
+}
+
+@media (min-width:450px) {
+    #title {
+        font-size: 6.2vw;
+    }
+
+    #description {
+        font-size: 3.4vw;
+    }
+
+    button[type="submit"] {
+        font-size: 2.8vw; 
+    }
+
+    textarea::placeholder {
+        font-size:2.8vw;
+        color: rgba(0, 0, 0, 0.305);
+    }
+
+    .description {
+        font-size: 3vw;
+    }
+
+    textarea {
+        width: 60%;
+        font-size: 2.8vw;
+        height: 12vw;
+    }
+
+    .checkbox-option {
+        width: 10vw;
+    }
+
+    select {
+        font-size: 2.6vw;
+    }
+
+    input {
+        font-size: 2.4vw;
+    }
+
+    label {
+        font-size: 3.2vw;
+    }
+}
+
+@media (min-width:650px) {
+    #title {
+        font-size: 5vw;
+    }
+
+    #description {
+        font-size: 2.4vw;
+    }
+
+    button[type="submit"] {
+        font-size: 2.2vw; 
+    }
+    
+
+    textarea::placeholder {
+        font-size:2.2vw;
+        color: rgba(0, 0, 0, 0.305);
+    }
+
+    .description {
+        font-size: 2vw;
+    }
+
+    textarea {
+        width: 75%;
+        height: 12vw;
+        font-size:2.2vw;
+    }
+
+    .checkbox-option {
+        width: 10vw;
+    }
+
+    select {
+        font-size: 1.8vw;
+    }
+
+    input {
+        font-size: 2vw;
+    }
+
+    label {
+        font-size: 2.6vw;
+    }
+}
+
+@media (min-width:800px) {
+    #title {
+        font-size: 4.2vw;
+    }
+
+    #description {
+        font-size: 2vw;
+    }
+
+    button[type="submit"] {
+        font-size: 1.8vw; 
+    }
+    
+
+    textarea::placeholder {
+        font-size:1.8vw;
+        color: rgba(0, 0, 0, 0.305);
+    }
+
+    .description {
+        font-size: 2vw;
+    }
+
+    textarea {
+        width: 70%;
+        font-size:1.8vw;
+        height: 9vw;
+    }
+
+    .checkbox-option {
+        width: 12vw;
+    }
+
+    select {
+        font-size: 1.6vw;
+    }
+
+    input {
+        font-size: 1.8vw;
+    }
+
+    label {
+        font-size: 2vw;
+    }
+}
+
+
+@media (min-width:920px) {
+    #title {
+        font-size: 3.8vw;
+    }
+
+    #description {
+        font-size: 2vw;
+    }
+
+    button[type="submit"] {
+        font-size: 1.6vw; 
+    }
+    
+
+    textarea::placeholder {
+        font-size:1.6vw;
+        color: rgba(0, 0, 0, 0.305);
+    }
+
+    .description {
+        font-size: 1.6vw;
+    }
+
+    textarea {
+        width: 75%;
+        font-size:1.6vw;
+        height: 7.5vw;
+    }
+
+    .checkbox-option {
+        width: 7vw;
+    }
+
+    select {
+        font-size: 1.4vw;
+    }
+
+    input {
+        font-size: 1.5vw;
+    }
+
+    label {
+        font-size: 1.8vw;
+    }
+}
+
+@media (min-width:1040px) {
+    #title {
+        font-size: 3.2vw;
+    }
+
+    #description {
+        font-size: 1.6vw;
+    }
+
+    button[type="submit"] {
+        font-size: 1.3vw; 
+    }
+    
+
+    textarea::placeholder {
+        font-size:1.4vw;
+        color: rgba(0, 0, 0, 0.305);
+    }
+
+    .description {
+        font-size: 1.4vw;
+    }
+
+    textarea {
+        width: 75%;
+        font-size:1.4vw;
+        height: 7.5vw;
+    }
+
+    .checkbox-option {
+        width: 7vw;
+    }
+
+    select {
+        font-size: 1.2vw;
+    }
+
+    input {
+        font-size: 1.2vw;
+    }
+
+    label {
+        font-size: 1.5vw;
+    }
+}
+
+@media (min-width:1230px) {
+    #title {
+        font-size: 2.8vw;
+    }
+
+    #description {
+        font-size: 1.5vw;
+    }
+
+    button[type="submit"] {
+        font-size: 1.2vw; 
+    }
+    
+
+    textarea::placeholder {
+        font-size:1.3vw;
+        color: rgba(0, 0, 0, 0.305);
+    }
+
+    .description {
+        font-size: 1.2vw;
+    }
+
+    textarea {
+        width: 75%;
+        font-size:1.3vw;
+        height: 6.4vw;
+    }
+
+    .checkbox-option {
+        width: 8vw;
+    }
+
+    select {
+        font-size: 1.1vw;
+    }
+
+    input {
+        font-size: 1.1vw;
+    }
+
+    label {
+        font-size: 1.35vw;
+    }
+}
+
+
+@media (min-width:1400px) {
+    #title {
+        font-size: 2.5vw;
+    }
+
+    #description {
+        font-size: 1.4vw;
+    }
+
+    button[type="submit"] {
+        font-size: 1.1vw; 
+    }
+    
+
+    textarea::placeholder {
+        font-size:1.2vw;
+        color: rgba(0, 0, 0, 0.305);
+    }
+
+    .description {
+        font-size: 1.15vw;
+    }
+
+    textarea {
+        width: 70%;
+        font-size:1.2vw;
+        height: 6vw;
+    }
+
+    .checkbox-option {
+        width: 8vw;
+    }
+
+    select {
+        font-size: 1vw;
+    }
+
+    input {
+        font-size: 1vw;
+    }
+
+    label {
+        font-size: 1.1vw;
+    }
+}
+
+@media (min-width:1520px) {
+    #title {
+        font-size: 2.2vw;
+    }
+
+    #description {
+        font-size: 1.1vw;
+    }
+
+    button[type="submit"] {
+        font-size: 1vw; 
+    }
+
+    textarea::placeholder {
+        font-size:1vw;
+        color: rgba(0, 0, 0, 0.305);
+    }
+
+    .description {
+        font-size: 1.05vw;
+    }
+
+    textarea {
+        width: 70%;
+        font-size:1vw;
+        height: 5.5vw;
+    }
+
+    .checkbox-option {
+        width: 9vw;
+    }
+
+    select {
+        font-size: .85vw;
+    }
+
+    input {
+        font-size: .8vw;
+    }
+
+    label {
+        font-size: 1.05vw;
+    }
+}
+
+@media (min-height: 800px) {
+    body {
+        margin: 0;
+    }
+}

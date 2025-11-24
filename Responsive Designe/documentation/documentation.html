@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main id="main-doc">
+      <h1>Programming languages</h1>
+      <nav id="navbar">
+        <header>
+          Languages
+        </header>
+        <ul class="list-links">
+          <li>
+            <a class="nav-link" href="#Java">Java</a>
+          </li>
+          <li>
+            <a class="nav-link" href="#Python">Python</a>
+          </li>
+          <li>
+            <a class="nav-link" href="#JavaScript">JavaScript</a>
+          </li>
+          <li>
+            <a class="nav-link" href="#C++">C++</a>
+          </li>
+          <li>
+            <a class="nav-link" href="#Ruby">Ruby</a>
+          </li>
+        </ul>
+      </nav>
+
+      <section class="main-section" id="Java">
+        <header>Java</header>
+        <p>Java is a programming language and computing platform that was first commercialized in 1995 by Sun Microsystems.</p>
+        <p>The Java programming language was originally developed by James Gosling of Sun Microsystems (founded in 1983 and later acquired on January 27, 2010 by Oracle), and released in 1995 as a fundamental component of Sun Microsystems' Java platform. Its syntax is largely derived from C and C++, but it has fewer low-level utilities than either. Java applications are compiled to bytecode (Java class), which can run on any Java virtual machine (JVM) regardless of the underlying computer architecture.</p>
+        <p>Sample code:</p>
+        <pre><code>void displayWidgets (Iterable<span><</span>Widget<span>></span> widgets) {
+  for (Widget w : widgets) {
+    w.display();
+  }
+}</code></pre>
+        <p>Language frameworks</p>
+        <ul>
+          <li class="frameworks">Spring</li>
+          <li class="frameworks">Hibernate</li>
+        </ul>
+      </section>
+      <hr>
+      <section class="main-section" id="Python">
+        <header>Python</header>
+        <p>Python is a high-level interpreted programming language whose philosophy emphasizes the readability of its code. It is a multi-paradigm programming language, as it partially supports object-orientation, imperative programming, and, to a lesser extent, functional programming. It is an interpreted, dynamic, and multi-platform language.</p>
+        <p>Managed by the Python Software Foundation, it is licensed under an open source license called the Python Software Foundation License.3 Python is consistently ranked as one of the most popular programming languages.</p>
+        <p>Sample code:</p>
+        <pre><code>int factorial(int x) {
+    if (x < 0 || x % 1 != 0) {
+        printf("x debe ser un numero entero mayor o igual a 0");
+        return -1; // Error
+    }
+    if (x == 0) {
+        return 1;
+    }
+    return x * factorial(x - 1);
+}</code></pre>
+        <p>Language frameworks</p>
+        <ul>
+          <li class="frameworks">Django</li>
+          <li class="frameworks">Flask</li>
+        </ul>
+      </section>
+      <hr>
+      <section class="main-section" id="JavaScript">
+        <header>JavaScript</header>
+        <p>JavaScript (commonly abbreviated JS) is an interpreted programming language, a dialect of the ECMAScript standard. It is defined as object-oriented, prototype-based, imperative, weakly typed, and dynamic.</p>
+        <p>It is mainly used on the client side, implemented as part of a web browser allowing for improvements in the user interface and dynamic web pages3​ and JavaScript on the server side (Server-side JavaScript or SSJS). Its use in applications external to the web, for example in PDF documents, desktop applications (mostly widgets) is also significant.</p>
+        <p>Sample code:</p>
+        <pre><code>var displayClosure = function() {
+  var count = 0;
+  return function () {
+    return ++count;
+  };
+}
+var inc = displayClosure();
+inc(); // devuelve 1
+inc(); // devuelve 2
+inc(); // devuelve 3</code></pre>
+        <p>Language frameworks</p>
+        <ul>
+          <li class="frameworks">Angular</li>
+          <li class="frameworks">React</li>
+        </ul>
+      </section>
+      <hr>
+      <section class="main-section" id="C++">
+        <header>C++</header>
+        <p>C++ is a programming language designed in 1979 by Bjarne Stroustrup. The intention behind its creation was to extend the C programming language and add mechanisms that allow the manipulation of objects. In this sense, from the point of view of object-oriented languages, C++ is a hybrid language.</p>
+        <p>Later, generic programming facilities were added, which were added to the structured programming and object-oriented programming paradigms. For this reason, it is often said that C++ is a multi-paradigm programming language.</p>
+        <p>Sample code:</p>
+        <pre><code>int main() {
+  int *unEntero = new int(12);
+  int *arrayDeEnteros = new int[25];
+  delete unEntero;
+  delete[] arrayDeEnteros;
+  return 0;
+}</code></pre>
+        <p>Language frameworks</p>
+        <ul>
+          <li class="frameworks">Qt</li>
+          <li class="frameworks">Boost</li>
+        </ul>
+      </section>
+      <hr>
+      <section class="main-section" id="Ruby">
+        <header>Ruby</header>
+        <p>
+          Ruby is an interpreted, reflective, object-oriented programming language created by Japanese programmer Yukihiro "Matz" Matsumoto, who began working on Ruby in 1993 and introduced it publicly in 1995. It combines syntax inspired by Python and Perl with object-oriented programming features similar to Smalltalk.
+        </p>
+        <p>
+          It also shares functionality with other programming languages ​​such as Lisp, Lua, Dylan and CLU. Ruby is a single-pass interpreted programming language and its official implementation is distributed under a free software license.
+        </p>
+        <p>Sample code:</p>
+        <pre><code>begin
+  File.open('p014estructuras.rb', 'r') do |f1|
+    while linea = f1.gets
+      puts linea
+    end
+  end
+end</code></pre>
+        <p>Language frameworks</p>
+        <ul>
+          <li class="frameworks">Ruby on Rails</li>
+          <li class="frameworks">Sinatra</li>
+        </ul>
+      </section>
+    </main>
+  </body>
+</html>

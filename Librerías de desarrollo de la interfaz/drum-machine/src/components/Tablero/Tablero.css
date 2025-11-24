@@ -1,0 +1,9 @@
+#drum-machine {
+    width: clamp(300px, 80vw, 450px);
+    background-color: rgb(50, 50, 50);
+}
+
+#display {
+    background-color: rgb(110, 110, 110);
+    height: 50px;
+}

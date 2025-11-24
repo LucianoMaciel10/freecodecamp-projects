@@ -1,0 +1,121 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    font-style: system-ui;
+    font-size: 20px;
+    font-weight: 200;
+    background-color: rgb(118, 154, 204);
+    scroll-padding-top: 140px;
+}
+
+#navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+}
+
+.links-list {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+    background-color: rgb(136, 179, 235);
+}
+
+#welcome-section {
+    display: grid;
+    place-content: center;
+    padding: 0;
+    margin: 0;
+    height: 100vh;
+    background-color: rgb(103, 138, 187);
+}
+
+main {
+    padding-bottom: 60px;
+}
+
+li {
+    flex: 1;
+    text-align: center;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: white;
+    letter-spacing: 1px;
+    display: block;
+    padding: 20px;
+    text-transform: uppercase;
+    font-weight: 600;
+    font-size: 3.5vw;
+    font-family: sans-serif;
+}
+
+.nav-link:hover {
+    background-color: rgb(122, 159, 208);
+}
+
+#projects {
+    margin: 0;
+    padding: 0;
+}
+
+.project-tile {
+    margin: 0;
+    font-family: sans-serif;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    margin: 80px 0;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+h1 {
+    font-family: sans-serif;
+    color: rgb(255, 255, 255);
+    text-transform: uppercase;
+    font-size: 4.3vw;
+    letter-spacing: 2px;
+    padding: 0;
+    margin: 0;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px 0;
+}
+
+a {
+    text-decoration: none;
+    color: rgb(188, 188, 188);
+}
+
+.grid-item {
+    width: 40vw;
+    height: 40vw;
+    margin: auto;
+    background-color: rgb(103, 138, 187);
+    display: grid;
+    font-size: 3.4vw;
+    place-content: center;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.646);
+}
+
+@media (min-width:850px) {
+    .grid-item {
+        font-size: 28px;
+    }
+}
+
+@media (min-width:540px) {
+    h1 {
+        font-size: 24px;
+    }
+
+    .nav-link {
+        font-size: 19px;
+    }
+}

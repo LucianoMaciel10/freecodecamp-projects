@@ -1,0 +1,137 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: system-ui;
+    overflow-x: hidden;
+    scroll-padding-top: 60px;
+}
+
+#nav-bar {
+    position: fixed;
+    top: -10px;
+    width: 100%;
+    background-color: white;
+}
+
+#header-img {
+    margin-top: 80px;
+    width: 200px;
+}
+
+#header {
+    text-align: center;
+}
+
+.nav-list {
+    display: flex;
+    list-style: none;
+    width: 100%;
+    justify-content: space-evenly;
+    padding: 0;
+    margin: 0;
+    margin-top: 10px;
+    border: 1px solid black;
+    padding: 0;
+}
+
+.nav-list li {
+    flex: 1;
+    text-align: center;
+    border: 1px solid rgba(0, 0, 0, 0.100)
+}
+
+a {
+    display: block;
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    padding: 14px 0;
+}
+
+a:hover {
+    background-color: rgba(0, 0, 0, 0.100);
+}
+
+.product-title { 
+    font-size: 40px;
+    margin-top: 20px;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+.product {
+    margin: 40px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+main {
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 15vw;
+    font-size: 20px;
+    font-weight: 200;
+}
+
+#home {
+    padding: 0;
+    margin: 0;
+    margin-bottom: 40px;
+}
+
+#email {
+    padding: 15px;
+    border: 1px solid black;
+    border-radius: 4px;
+}
+
+#submit {
+    padding: 15px;
+    cursor: pointer;
+}
+
+#form {
+    text-align: center;
+}
+
+p {
+    text-align: justify;
+}
+
+.spec {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    justify-content: space-between;
+}
+
+.price {
+    border: 1px solid black;
+    padding: 4px;
+    background-color: rgba(0, 0, 0, 0.100);
+}
+
+hr {
+    width: 100%;
+}
+
+#specs > h2 {
+    text-align: center;
+}
+
+#info > h2 {
+    text-align: center;
+}
+
+iframe {
+    width: clamp(300px, 100vw, 560px);
+}
+
+@media (screen) {
+    
+}

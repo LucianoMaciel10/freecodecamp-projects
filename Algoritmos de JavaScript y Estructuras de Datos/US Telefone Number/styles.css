@@ -1,0 +1,138 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: system-ui;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+    background-color: rgb(142, 106, 249);
+}
+
+.main-container {
+    width: clamp(280px, 17vw, 400px);
+    height: clamp(300px, 50vh, 500px);
+    background: linear-gradient(rgb(210, 134, 235),rgb(230, 207, 150));
+    border-radius: 20px;
+    border: 3px solid white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+    border-top: 24px solid white;
+    position: relative;
+}
+
+.buttons {
+    display: flex;
+    justify-content: space-around;
+    padding: 12px 0;
+    background-color: rgb(241, 241, 241);
+}
+
+#check-btn, #clear-btn {
+    border: 1px solid rgb(205, 205, 205);
+    border-radius: 20px;
+    padding: 8px 16px;
+    cursor: pointer;
+}
+
+#check-btn:active, #clear-btn:active {
+    background-color: rgb(228, 228, 228);
+}
+
+#user-input {
+    margin: 0 10px;
+    margin-top: 20px;
+    padding: 10px;
+    background-color: rgba(234, 216, 147, 0.436);
+    text-align: center;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+#user-input::placeholder {
+    color: rgba(255, 255, 255, 0.699);
+    font-size: 15px;
+    font-weight: 600;
+    text-shadow: 2px 2px rgba(0, 0, 0, 0.153);
+}
+
+#results-div {
+    text-align: center;
+    position: absolute;
+    top: 75px;
+    height: 69%;
+    overflow-y: scroll;
+    margin: 0 10px;
+    padding: 0 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+::-webkit-scrollbar {
+    display: none; /* Oculta el scroll */
+}
+
+.result {
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+h1 {
+    margin: 0;
+    position: relative;
+    bottom: 50px;
+    color: white;   
+    font-size: clamp(20px, 6vw, 32px);
+}
+
+@media (max-height: 950px) {
+    #results-div {
+        height: 34vh;
+    }
+}
+
+@media (max-height: 900px) {
+    #results-div {
+        height: 33vh;
+    }
+}
+
+@media (max-height: 830px) {
+    #results-div {
+        height: 32vh;
+    }
+}
+
+@media (max-height: 770px) {
+    #results-div {
+        height: 31vh;
+    }
+}
+
+@media (max-height: 730px) {
+    #results-div {
+        height: 30vh;
+    }
+}
+
+@media (max-height: 700px) {
+    #results-div {
+        height: 28vh;
+    }
+}
+
+@media (max-height: 630px) {
+    #results-div {
+        height: 27vh;
+    }
+}

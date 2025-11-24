@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Treemap diagram</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <h1 id="title">Kickstarter Pledges</h1>
+      <h3 id="description">Top 100 products promised by the Kickstarter platform</h3>
+      <svg class="map"></svg>
+      <svg id="legend">
+        <g>
+          <rect x="0" y="0" class="legend-item" width="30" height="30" fill="#FF8A80"></rect>
+          <text x="40" y="20">Product Design</text>
+        </g>
+        <g>
+          <rect x="0" y="40" class="legend-item" width="30" height="30" fill="#FFAB91"></rect>
+          <text x="40" y="60">Tabletop Games</text>
+        </g>
+        <g>
+          <rect x="0" y="80" class="legend-item" width="30" height="30" fill="#FFD180"></rect>
+          <text x="40" y="100">Video Games</text>
+        </g>
+        <g>
+          <rect x="0" y="120" class="legend-item" width="30" height="30" fill="#FFFF8D"></rect>
+          <text x="40" y="140">Technology</text>
+        </g>
+
+        <g>
+          <rect x="180" y="0" class="legend-item" width="30" height="30" fill="#B9F6CA"></rect>
+          <text x="220" y="20">Hardware</text>
+        </g>
+        <g>
+          <rect x="180" y="40" class="legend-item" width="30" height="30" fill="#A7FFEB"></rect>
+          <text x="220" y="60">Sound</text>
+        </g>
+        <g>
+          <rect x="180" y="80" class="legend-item" width="30" height="30" fill="#80D8FF"></rect>
+          <text x="220" y="100">Gaming Hardware</text>
+        </g>
+        <g>
+          <rect x="180" y="120" class="legend-item" width="30" height="30" fill="#82B1FF"></rect>
+          <text x="220" y="140">Narrative Film</text>
+        </g>
+
+        <g>
+          <rect x="360" y="0" class="legend-item" width="30" height="30" fill="#B388FF"></rect>
+          <text x="400" y="20">3D Printing</text>
+        </g>
+        <g>
+          <rect x="360" y="40" class="legend-item" width="30" height="30" fill="#EA80FC"></rect>
+          <text x="400" y="60">Television</text>
+        </g>
+        <g>
+          <rect x="360" y="80" class="legend-item" width="30" height="30" fill="#FF80AB"></rect>
+          <text x="400" y="100">Web</text>
+        </g>
+        <g>
+          <rect x="360" y="120" class="legend-item" width="30" height="30" fill="#FF9E80"></rect>
+          <text x="400" y="140">Wearables</text>
+        </g>
+
+        <g>
+          <rect x="540" y="0" class="legend-item" width="30" height="30" fill="#FFC947"></rect>
+          <text x="580" y="20">Food</text>
+        </g>
+        <g>
+          <rect x="540" y="40" class="legend-item" width="30" height="30" fill="#FFD54F"></rect>
+          <text x="580" y="60">Games</text>
+        </g>
+        <g>
+          <rect x="540" y="80" class="legend-item" width="30" height="30" fill="#CFD8DC"></rect>
+          <text x="580" y="100">Sculpture</text>
+        </g>
+        <g>
+          <rect x="540" y="120" class="legend-item" width="30" height="30" fill="#90CAF9"></rect>
+          <text x="580" y="140">Apparel</text>
+        </g>
+
+        <g>
+          <rect x="720" y="20" class="legend-item" width="30" height="30" fill="#80CBC4"></rect>
+          <text x="760" y="40">Art</text>
+        </g>
+        <g>
+          <rect x="720" y="60" class="legend-item" width="30" height="30" fill="#F8BBD0"></rect>
+          <text x="760" y="80">Gadgets</text>
+        </g>
+        <g>
+          <rect x="720" y="100" class="legend-item" width="30" height="30" fill="#C5E1A5"></rect>
+          <text x="760" y="120">Drinks</text>
+        </g>
+      </svg>
+    </div>
+    <script src="script.js"></script>
+    <script src="https://cdn.freecodecamp.org/testable-projects-fcc/v1/bundle.js"></script>
+  </body> 
+</html>

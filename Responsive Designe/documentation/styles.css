@@ -1,0 +1,118 @@
+body, html {
+    width: 100vw;
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+    font-family: system-ui;
+    background-color: rgb(200, 200, 200);
+    overflow-x: hidden;
+    scroll-padding-top: 60px;
+}
+
+#navbar {
+    padding-top: 20px;
+    background-color: rgba(128, 128, 128, 0.756);
+}
+
+.list-links {
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    list-style-type: none;
+    background-color: rgb(219, 79, 79);
+    width: 100%;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: white;
+    padding: 20px 50px;
+    font-size: 20px;
+    display: block; 
+}
+
+.nav-link:hover {
+    background-color: rgb(196, 71, 71);
+}
+
+#main-doc {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+h1 {
+    background-color: rgba(128, 128, 128, 0.756);
+    margin: 0;
+    text-align: center;
+    padding-top: 15px;
+    color: rgb(239, 237, 237);
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.463);
+}
+
+pre {
+    overflow-x: auto;
+    white-space: pre-wrap; 
+    word-wrap: break-word; 
+}
+
+header {
+    font-weight: 500;
+    color: white;
+    font-size: 20px;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.463);
+}
+
+section > header {
+    margin-bottom: 4px;
+    font-size: 28px;
+    background-color: rgba(128, 128, 128, 0.665);
+    padding-left: 4px;
+}
+
+section {
+    text-align: justify;
+    padding: 24px;
+    padding-bottom: 0;
+    font-size: 18px;
+}
+
+nav > header {
+    text-align: center;
+    margin-bottom: 4px;
+}
+
+p {
+    margin: 0;
+    line-height: 30px;
+    font-weight: 500;
+    color: rgba(0, 0, 0, 0.512);
+}
+
+ul {
+    margin: 0;
+}
+
+pre {
+    margin: 0;
+    padding: 14px;
+    background-color: rgba(0, 0, 0, 0.445);
+}
+
+code {
+    color: white;
+}
+
+hr {
+    margin-top: 40px;
+}
+
+.frameworks {
+    font-weight: 500;
+    color: rgba(0, 0, 0, 0.512);
+}
+
+@media screen {
+    
+}

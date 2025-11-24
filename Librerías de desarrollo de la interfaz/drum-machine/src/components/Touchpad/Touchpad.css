@@ -1,0 +1,9 @@
+.drum-pad {
+    padding: 40px;
+    cursor: pointer;
+    background: radial-gradient(rgba(108, 108, 108, 0.085) 50%, rgb(23, 23, 23));
+}
+
+.drum-pad:active {
+    border: none !important;
+}
